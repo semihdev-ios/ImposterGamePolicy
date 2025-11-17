@@ -84,6 +84,14 @@ Privacy Policy
                 Length: Lifetime
                 Price: $9.99
 
+                Title: Who is the imposter - Fake it Subscription
+                Length: Yearly
+                Price: $19.99
+
+                Title: Who is the imposter - Fake it Subscription
+                Length: Special Yearly
+                Price: $9.99
+
                 Functional links to the privacy policy and Terms of Use (EULA): Privacy Policy | Terms of Use
                 https://github.com/semihdev-ios/ImposterGamePolicy/blob/main/policy.txt
                 
